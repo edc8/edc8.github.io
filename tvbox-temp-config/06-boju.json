@@ -1,0 +1,17 @@
+{
+  "wallpaper": "https://789.st/zLP7cyj",
+  "logo": "https://avatars.githubusercontent.com/u/64282354?v=4&size=64",
+  "warningText": "YK Android 4.4 单源排查配置（临时）",
+  "sites": [
+    {
+      "key": "boju",
+      "name": "✈️YK┃播剧网┃py",
+      "type": 3,
+      "api": "https://v4.gh-proxy.org/https://raw.githubusercontent.com/edc8/gieek/main/py/boju.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    }
+  ]
+}
