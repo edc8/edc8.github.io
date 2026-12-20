@@ -1,0 +1,18 @@
+{
+  "wallpaper": "https://789.st/zLP7cyj",
+  "logo": "https://avatars.githubusercontent.com/u/64282354?v=4&size=64",
+  "warningText": "YK Android 4.4 单源排查配置（临时）",
+  "sites": [
+    {
+      "key": "荐片",
+      "name": "✈️丨YK荐片 丨 磁力",
+      "type": 3,
+      "api": "https://v4.gh-proxy.org/https://raw.githubusercontent.com/edc8/gieek/main/py/%E8%8D%90%E7%89%87.py",
+      "ext": "",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "category": "网盘/磁力"
+    }
+  ]
+}
