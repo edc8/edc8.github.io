@@ -1,0 +1,33 @@
+{
+  "wallpaper": "https://789.st/zLP7cyj",
+  "logo": "https://avatars.githubusercontent.com/u/64282354?v=4&size=64",
+  "warningText": "YK Android 4.4 单源排查配置（临时）",
+  "sites": [
+    {
+      "key": "量子资源",
+      "name": "✈️YK┃量子┃资源",
+      "type": 1,
+      "api": "https://lzzyapi.com/api.php/provide/vod/",
+      "playurl": "json:http://jx.84jia.com/m3u8ts.php?url=",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "categories": [
+        "国产剧",
+        "国产动漫",
+        "泰国剧",
+        "台湾剧",
+        "香港剧",
+        "欧美剧",
+        "韩国剧",
+        "日本剧",
+        "动漫",
+        "体育",
+        "剧情片",
+        "动作片",
+        "爱情片",
+        "喜剧片"
+      ]
+    }
+  ]
+}
